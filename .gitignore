@@ -1,0 +1,10 @@
+.venv/
+.python/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+data/working/*.json
+data/working/*/
+data/working/*.csv
+data/output/*
+.streamlit/secrets.toml

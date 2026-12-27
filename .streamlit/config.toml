@@ -1,0 +1,13 @@
+[server]
+maxUploadSize = 2048
+
+[theme]
+base = "light"
+primaryColor = "#17685B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6F5"
+textColor = "#203332"
+font = "sans serif"
+borderColor = "#D9E3E0"
+baseRadius = "medium"
+showWidgetBorder = true
