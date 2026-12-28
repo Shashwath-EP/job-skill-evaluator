@@ -460,7 +460,7 @@
         {
           "jd_id": "JD006",
           "skill": "Prototyping",
-          "requirement": "Required",
+          "requirement": "Preferred",
           "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
           "note": ""
         }
@@ -507,6 +507,88 @@
               "jd_id": "JD006",
               "skill": "Prototyping",
               "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T14:05:03.484823+00:00",
+          "rows": [
+            {
+              "jd_id": "JD006",
+              "skill": "Wireframing",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "User Research",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Figma",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Design Systems",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Prototyping",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        },
+        {
+          "timestamp": "2026-12-28T14:05:05.173719+00:00",
+          "rows": [
+            {
+              "jd_id": "JD006",
+              "skill": "Wireframing",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "User Research",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Figma",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Design Systems",
+              "requirement": "Required",
+              "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD006",
+              "skill": "Prototyping",
+              "requirement": "Preferred",
               "evidence": "You will use Wireframing, User Research, Figma and Design Systems every day.",
               "note": ""
             }
@@ -1130,7 +1212,7 @@
         {
           "jd_id": "JD013",
           "skill": "Docker",
-          "requirement": "Required",
+          "requirement": "Preferred",
           "evidence": "Nice to have: Docker.",
           "note": ""
         }
@@ -1140,6 +1222,88 @@
         {
           "timestamp": "2026-12-28T02:43:27.984168+00:00",
           "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T14:05:22.219087+00:00",
+          "rows": [
+            {
+              "jd_id": "JD013",
+              "skill": "Node.js",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "PostgreSQL",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "REST APIs",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "Docker",
+              "requirement": "Required",
+              "evidence": "Nice to have: Docker.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        },
+        {
+          "timestamp": "2026-12-28T14:05:24.553296+00:00",
+          "rows": [
+            {
+              "jd_id": "JD013",
+              "skill": "Node.js",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "PostgreSQL",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "REST APIs",
+              "requirement": "Required",
+              "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD013",
+              "skill": "Docker",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: Docker.",
+              "note": ""
+            }
+          ],
           "complete": false
         }
       ]
@@ -1893,7 +2057,7 @@
         {
           "jd_id": "JD030",
           "skill": "Interviewing",
-          "requirement": "Required",
+          "requirement": "Preferred",
           "evidence": "Interviewing is a plus, not a must.",
           "note": ""
         }
@@ -1903,6 +2067,74 @@
         {
           "timestamp": "2026-12-28T03:27:15.518740+00:00",
           "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T14:05:50.590948+00:00",
+          "rows": [
+            {
+              "jd_id": "JD030",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "HR Operations",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "Interviewing",
+              "requirement": "Required",
+              "evidence": "Interviewing is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        },
+        {
+          "timestamp": "2026-12-28T14:05:52.194381+00:00",
+          "rows": [
+            {
+              "jd_id": "JD030",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "HR Operations",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD030",
+              "skill": "Interviewing",
+              "requirement": "Preferred",
+              "evidence": "Interviewing is a plus, not a must.",
+              "note": ""
+            }
+          ],
           "complete": false
         }
       ]
@@ -3631,5 +3863,33 @@
       "rationale": "Social Media can refer to Social Media Marketing when the context explicitly involves marketing or promotional activities."
     }
   ],
-  "patterns": []
+  "patterns": [
+    {
+      "name": "Unsupported skill predictions",
+      "explanation": "The model predicts skills that are not supported by the job description, including unrelated technical skills and soft skills. These false positives introduce irrelevant information and reduce tagging precision.",
+      "examples": [
+        "JD003 | Wrong | Leadership",
+        "JD004 | Wrong | SAP",
+        "JD007 | Wrong | Kubernetes"
+      ]
+    },
+    {
+      "name": "Missing required skills",
+      "explanation": "The model sometimes fails to identify explicitly stated required skills, even when they appear in clearly defined requirement lists. These omissions exclude essential job qualifications.",
+      "examples": [
+        "JD002 | Missing | React",
+        "JD043 | Missing | PostgreSQL",
+        "JD044 | Missing | Copy Editing"
+      ]
+    },
+    {
+      "name": "Missing preferred skills",
+      "explanation": "The model overlooks optional skills introduced through phrases such as nice to have, bonus, and a plus. These are valid mentions under the evaluation methodology, and their omission reduces recall.",
+      "examples": [
+        "JD001 | Missing | Data Cleaning",
+        "JD017 | Missing | GST",
+        "JD045 | Missing | Canva"
+      ]
+    }
+  ]
 }

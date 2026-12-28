@@ -1,0 +1,257 @@
+﻿jd_id,skill,raw_predictions,canonical_skill,label,requirement,evidence,note,mapping_status
+JD001,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"We need someone who knows Python, Statistics and Microsoft Excel.",,Mapped
+JD001,Python,Python,Python,Correct,Required,"We need someone who knows Python, Statistics and Microsoft Excel.",,Mapped
+JD001,Statistics,Statistics,Statistics,Correct,Required,"We need someone who knows Python, Statistics and Microsoft Excel.",,Mapped
+JD001,Teamwork,Teamwork,,Wrong,,,,Unmapped
+JD001,Data Cleaning,,Data Cleaning,Missing,Preferred,"Data Cleaning is a plus, not a must.",,Not predicted
+JD002,CSS,CSS,CSS,Correct,Required,"You will use React, TypeScript, CSS and JavaScript every day",,Mapped
+JD002,JavaScript,JavaScript,JavaScript,Correct,Required,"You will use React, TypeScript, CSS and JavaScript every day",,Mapped
+JD002,TypeScript,TypeScript,TypeScript,Correct,Required,"You will use React, TypeScript, CSS and JavaScript every day",,Mapped
+JD002,HTML,,HTML,Missing,Preferred,Nice to have: HTML,,Not predicted
+JD002,React,,React,Missing,Required,"You will use React, TypeScript, CSS and JavaScript every day",,Not predicted
+JD003,Docker,Docker,Docker,Correct,Required,"You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,Mapped
+JD003,Node.js,Node,Node.js,Correct,Required,"You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,Mapped
+JD003,PostgreSQL,PostgreSQL,PostgreSQL,Correct,Required,"You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,Mapped
+JD003,REST APIs,REST APIs,REST APIs,Correct,Required,"You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,Mapped
+JD003,Leadership,Leadership,,Wrong,,,,Unmapped
+JD003,Git,,Git,Missing,Required,"You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,Not predicted
+JD003,Python,,Python,Missing,Preferred,Bonus if you have used Python,,Not predicted
+JD004,Content Writing,Content Writing,Content Writing,Correct,Required,"We need someone who knows Content Writing, Research and WordPress.",,Mapped
+JD004,Research,Research,Research,Correct,Required,"We need someone who knows Content Writing, Research and WordPress.",,Mapped
+JD004,SAP,SAP,SAP,Wrong,,,,Mapped
+JD004,SEO,SEO,SEO,Correct,Preferred,Bonus if you have used SEO.,,Mapped
+JD004,WordPress,WordPress,WordPress,Correct,Required,"We need someone who knows Content Writing, Research and WordPress.",,Mapped
+JD005,Canva,Canva,Canva,Correct,Required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,Mapped
+JD005,Copywriting,Copywriting,Copywriting,Correct,Required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,Mapped
+JD005,Email Marketing,Email Marketing,Email Marketing,Correct,Required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,Mapped
+JD005,Google Analytics,Google Analytics,Google Analytics,Correct,Required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,Mapped
+JD005,Machine Learning,Machine Learning,Machine Learning,Wrong,,,,Mapped
+JD005,Social Media Marketing,Social Media Marketing,Social Media Marketing,Correct,Preferred,Bonus if you have used Social Media Marketing.,,Mapped
+JD006,Design Systems,Design Systems,Design Systems,Correct,Required,"You will use Wireframing, User Research, Figma and Design Systems every day.",,Mapped
+JD006,Figma,Figma,Figma,Correct,Required,"You will use Wireframing, User Research, Figma and Design Systems every day.",,Mapped
+JD006,User Research,User Research,User Research,Correct,Required,"You will use Wireframing, User Research, Figma and Design Systems every day.",,Mapped
+JD006,Wireframing,Wireframing,Wireframing,Correct,Required,"You will use Wireframing, User Research, Figma and Design Systems every day.",,Mapped
+JD006,Prototyping,,Prototyping,Missing,Preferred,"You will use Wireframing, User Research, Figma and Design Systems every day.",,Not predicted
+JD007,Accounting,Accounting,Accounting,Correct,Required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,Mapped
+JD007,Financial Modelling,Financial Modeling,Financial Modelling,Correct,Required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,Mapped
+JD007,GST,GST,GST,Correct,Required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,Mapped
+JD007,Kubernetes,Kubernetes,Kubernetes,Wrong,,,,Mapped
+JD007,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,Mapped
+JD007,Tally,,Tally,Missing,Preferred,Bonus if you have used Tally.,,Not predicted
+JD008,PyTorch,PyTorch,PyTorch,Correct,Required,"ou will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,Mapped
+JD008,Python,Python,Python,Correct,Required,"ou will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,Mapped
+JD008,SQL,SQL,SQL,Correct,Required,"ou will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,Mapped
+JD008,Statistics,Statistics,Statistics,Correct,Required,"ou will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,Mapped
+JD008,Time Management,Time Management,,Wrong,,,,Unmapped
+JD008,Machine Learning,,Machine Learning,Missing,Required,"ou will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,Not predicted
+JD008,Pandas,,Pandas,Missing,Preferred,Bonus if you have used Pandas.,,Not predicted
+JD009,Customer Support,Customer Support,Customer Support,Correct,Required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,Mapped
+JD009,Written English,Written English,Written English,Correct,Required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,Mapped
+JD009,Zendesk,Zendesk,Zendesk,Correct,Preferred,Bonus if you have used Zendesk.,,Mapped
+JD009,Microsoft Excel,,Microsoft Excel,Missing,Required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,Not predicted
+JD010,Recruiting,Recruiting,Recruiting,Correct,Required,"You will use Recruiting, Interviewing and HR Operations every day.",,Mapped
+JD010,HR Operations,,HR Operations,Missing,Required,"You will use Recruiting, Interviewing and HR Operations every day.",,Not predicted
+JD010,Interviewing,,Interviewing,Missing,Required,"You will use Recruiting, Interviewing and HR Operations every day.",,Not predicted
+JD010,Microsoft Excel,,Microsoft Excel,Missing,Preferred,"Microsoft Excel is a plus, not a must.",,Not predicted
+JD011,Data Cleaning,Data Cleaning,Data Cleaning,Correct,Required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,Mapped
+JD011,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,Mapped
+JD011,Power BI,Power BI,Power BI,Correct,Required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,Mapped
+JD011,Python,Python,Python,Correct,Preferred,Bonus if you have used Python.,,Mapped
+JD011,SQL,SQL,SQL,Correct,Required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,Mapped
+JD011,Tableau,Tableau,Tableau,Correct,Required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,Mapped
+JD011,Leadership,Leadership,,Wrong,,,,Unmapped
+JD012,CSS,CSS,CSS,Correct,Required,"You will use CSS, TypeScript and Git every day.",,Mapped
+JD012,Git,Git,Git,Correct,Required,"You will use CSS, TypeScript and Git every day.",,Mapped
+JD012,Kubernetes,Kubernetes,Kubernetes,Wrong,,,,Mapped
+JD012,TypeScript,TypeScript,TypeScript,Correct,Required,"You will use CSS, TypeScript and Git every day.",,Mapped
+JD012,HTML,,HTML,Missing,Preferred,Bonus if you have used HTML.,,Not predicted
+JD013,Node.js,Node,Node.js,Correct,Required,"You will use Node.js, PostgreSQL and Python every day.",,Mapped
+JD013,Python,Python,Python,Correct,Required,"You will use Node.js, PostgreSQL and Python every day.",,Mapped
+JD013,Problem Solving,Problem Solving,,Wrong,,,,Unmapped
+JD013,Docker,,Docker,Missing,Preferred,Nice to have: Docker.,,Not predicted
+JD013,PostgreSQL,,PostgreSQL,Missing,Required,"You will use Node.js, PostgreSQL and Python every day.",,Not predicted
+JD013,REST APIs,,REST APIs,Missing,Required,"You will use Node.js, PostgreSQL and Python every day.",,Not predicted
+JD014,Research,Research,Research,Correct,Required,"We need someone who knows Research, SEO and Content Writing.",,Mapped
+JD014,SEO,SEO,SEO,Correct,Required,"We need someone who knows Research, SEO and Content Writing.",,Mapped
+JD014,Content Writing,,Content Writing,Missing,Required,"We need someone who knows Research, SEO and Content Writing.",,Not predicted
+JD014,WordPress,,WordPress,Missing,Preferred,"WordPress is a plus, not a must.",,Not predicted
+JD015,Copywriting,Copywriting,Copywriting,Correct,Required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,Mapped
+JD015,Email Marketing,Email Marketing,Email Marketing,Correct,Required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,Mapped
+JD015,Google Analytics,Google Analytics,Google Analytics,Correct,Required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,Mapped
+JD015,Leadership,Leadership,,Wrong,,,,Unmapped
+JD015,Canva,,Canva,Missing,Required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,Not predicted
+JD015,Social Media Marketing,,Social Media Marketing,Missing,Preferred,Bonus if you have used Social Media Marketing.,,Not predicted
+JD016,Design Systems,Design Systems,Design Systems,Correct,Required,"You must be comfortable with Prototyping, Figma and Design Systems.",,Mapped
+JD016,Prototyping,Prototyping,Prototyping,Correct,Required,"You must be comfortable with Prototyping, Figma and Design Systems.",,Mapped
+JD016,Figma,,Figma,Missing,Required,"You must be comfortable with Prototyping, Figma and Design Systems.",,Not predicted
+JD016,Wireframing,,Wireframing,Missing,Preferred,Nice to have: Wireframing.,,Not predicted
+JD017,Accounting,Accounting,Accounting,Correct,Required,"Required: Tally, Accounting and Financial Modelling.",,Mapped
+JD017,Financial Modelling,Financial Modeling,Financial Modelling,Correct,Required,"Required: Tally, Accounting and Financial Modelling.",,Mapped
+JD017,Tally,Tally,Tally,Correct,Required,"Required: Tally, Accounting and Financial Modelling.",,Mapped
+JD017,GST,,GST,Missing,Preferred,Bonus if you have used GST.,,Not predicted
+JD018,Blockchain,Blockchain,Blockchain,Wrong,,,,Mapped
+JD018,Machine Learning,Machine Learning,Machine Learning,Correct,Required,"Required: Machine Learning, Pandas, SQL and PyTorch.",,Mapped
+JD018,Pandas,Pandas,Pandas,Correct,Required,"Required: Machine Learning, Pandas, SQL and PyTorch.",,Mapped
+JD018,PyTorch,PyTorch,PyTorch,Correct,Required,"Required: Machine Learning, Pandas, SQL and PyTorch.",,Mapped
+JD018,SQL,SQL,SQL,Correct,Required,"Required: Machine Learning, Pandas, SQL and PyTorch.",,Mapped
+JD018,Statistics,,Statistics,Missing,Preferred,Bonus if you have used Statistics.,,Not predicted
+JD019,Customer Support,Customer Support,Customer Support,Correct,Required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,Mapped
+JD019,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,Mapped
+JD019,Teamwork,Teamwork,,Wrong,,,,Unmapped
+JD019,Written English,,Written English,Missing,Required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,Not predicted
+JD019,Zendesk,,Zendesk,Missing,Preferred,Bonus if you have used Zendesk.,,Not predicted
+JD020,Interviewing,Interviewing,Interviewing,Correct,Required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",,Mapped
+JD020,Microsoft Excel,Excel,Microsoft Excel,Correct,Required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",,Mapped
+JD020,Recruiting,Recruiting,Recruiting,Correct,Required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",,Mapped
+JD020,HR Operations,,HR Operations,Missing,Preferred,"HR Operations is a plus, not a must.",,Not predicted
+JD021,Data Cleaning,Data Cleaning,Data Cleaning,Correct,Required,"Required: SQL, Tableau, Data Cleaning and Statistics.",,Mapped
+JD021,SQL,SQL,SQL,Correct,Required,"Required: SQL, Tableau, Data Cleaning and Statistics.",,Mapped
+JD021,Statistics,Statistics,Statistics,Correct,Required,"Required: SQL, Tableau, Data Cleaning and Statistics.",,Mapped
+JD021,Tableau,Tableau,Tableau,Correct,Required,"Required: SQL, Tableau, Data Cleaning and Statistics.",,Mapped
+JD021,Python,,Python,Missing,Preferred,Nice to have: Python.,,Not predicted
+JD022,CSS,CSS,CSS,Correct,Required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,Mapped
+JD022,Git,Git,Git,Correct,Preferred,"Git is a plus, not a must.",,Mapped
+JD022,JavaScript,JS,JavaScript,Correct,Required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,Mapped
+JD022,React,React,React,Correct,Required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,Mapped
+JD022,TypeScript,TypeScript,TypeScript,Correct,Required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,Mapped
+JD022,HTML,,HTML,Missing,Required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,Not predicted
+JD023,Docker,Docker,Docker,Correct,Required,"We need someone who knows Python, Docker, Node.js and REST APIs",,Mapped
+JD023,Node.js,Node,Node.js,Correct,Required,"We need someone who knows Python, Docker, Node.js and REST APIs",,Mapped
+JD023,PostgreSQL,PostgreSQL,PostgreSQL,Correct,Preferred,Bonus if you have used PostgreSQL.,,Mapped
+JD023,Python,Python,Python,Correct,Required,"We need someone who knows Python, Docker, Node.js and REST APIs",,Mapped
+JD023,REST APIs,API,REST APIs,Correct,Required,"We need someone who knows Python, Docker, Node.js and REST APIs",,Mapped
+JD023,Communication,Communication,,Wrong,,,,Unmapped
+JD024,Copy Editing,Copy Editing,Copy Editing,Correct,Required,"We need someone who knows WordPress, Copy Editing and SEO.",,Mapped
+JD024,SEO,SEO,SEO,Correct,Required,"We need someone who knows WordPress, Copy Editing and SEO.",,Mapped
+JD024,WordPress,WordPress,WordPress,Correct,Required,"We need someone who knows WordPress, Copy Editing and SEO.",,Mapped
+JD024,Research,,Research,Missing,Preferred,"Research is a plus, not a must.",,Not predicted
+JD025,Canva,Canva,Canva,Correct,Required,"We need someone who knows Canva, Google Analytics and Email Marketing.",,Mapped
+JD025,Email Marketing,Email Marketing,Email Marketing,Correct,Required,"We need someone who knows Canva, Google Analytics and Email Marketing.",,Mapped
+JD025,Google Analytics,Google Analytics,Google Analytics,Correct,Required,"We need someone who knows Canva, Google Analytics and Email Marketing.",,Mapped
+JD025,Kubernetes,Kubernetes,Kubernetes,Wrong,,,,Mapped
+JD025,Leadership,Leadership,,Wrong,,,,Unmapped
+JD025,Social Media Marketing,,Social Media Marketing,Missing,Preferred,"Social Media Marketing is a plus, not a must.",,Not predicted
+JD026,Design Systems,Design Systems,Design Systems,Correct,Required,"We need someone who knows Wireframing, Design Systems and Figma.",,Mapped
+JD026,Figma,Figma,Figma,Correct,Required,"We need someone who knows Wireframing, Design Systems and Figma.",,Mapped
+JD026,Wireframing,Wireframing,Wireframing,Correct,Required,"We need someone who knows Wireframing, Design Systems and Figma.",,Mapped
+JD026,Leadership,Leadership,,Wrong,,,,Unmapped
+JD026,Prototyping,,Prototyping,Missing,Preferred,"Prototyping is a plus, not a must.",,Not predicted
+JD027,Financial Modelling,Financial Modeling,Financial Modelling,Correct,Required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,Mapped
+JD027,Tally,Tally,Tally,Correct,Required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,Mapped
+JD027,Problem Solving,Problem Solving,,Wrong,,,,Unmapped
+JD027,Accounting,,Accounting,Missing,Required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,Not predicted
+JD027,GST,,GST,Missing,Required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,Not predicted
+JD027,Microsoft Excel,,Microsoft Excel,Missing,Preferred,Nice to have: Microsoft Excel.,,Not predicted
+JD028,Pandas,Pandas,Pandas,Correct,Required,"You will use Machine Learning, Pandas and PyTorch every day.",,Mapped
+JD028,PyTorch,PyTorch,PyTorch,Correct,Required,"You will use Machine Learning, Pandas and PyTorch every day.",,Mapped
+JD028,Python,Python,Python,Correct,Required,Bonus if you have used Python.,,Mapped
+JD028,Machine Learning,,Machine Learning,Missing,Required,"You will use Machine Learning, Pandas and PyTorch every day.",,Not predicted
+JD029,Customer Support,Customer Support,Customer Support,Correct,Preferred,Nice to have: Customer Support.,,Mapped
+JD029,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,Mapped
+JD029,Written English,Written English,Written English,Correct,Required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,Mapped
+JD029,Zendesk,,Zendesk,Missing,Required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,Not predicted
+JD030,Blockchain,Blockchain,Blockchain,Wrong,,,,Mapped
+JD030,HR Operations,HR Operations,HR Operations,Correct,Required,"Required: Microsoft Excel, HR Operations and Recruiting.",,Mapped
+JD030,Microsoft Excel,Excel,Microsoft Excel,Correct,Required,"Required: Microsoft Excel, HR Operations and Recruiting.",,Mapped
+JD030,Recruiting,Recruiting,Recruiting,Correct,Required,"Required: Microsoft Excel, HR Operations and Recruiting.",,Mapped
+JD030,Leadership,Leadership,,Wrong,,,,Unmapped
+JD030,Interviewing,,Interviewing,Missing,Preferred,"Interviewing is a plus, not a must.",,Not predicted
+JD031,Data Cleaning,Data Cleaning,Data Cleaning,Correct,Required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,Mapped
+JD031,Microsoft Excel,Excel,Microsoft Excel,Correct,Required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,Mapped
+JD031,Python,Python,Python,Correct,Required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,Mapped
+JD031,Statistics,Statistics,Statistics,Correct,Required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,Mapped
+JD031,Communication,Communication,,Wrong,,,,Unmapped
+JD031,SQL,,SQL,Missing,Preferred,"SQL is a plus, not a must.",,Not predicted
+JD032,Git,Git,Git,Correct,Required,"You will use React, HTML, JavaScript and Git every day.",,Mapped
+JD032,HTML,HTML,HTML,Correct,Required,"You will use React, HTML, JavaScript and Git every day.",,Mapped
+JD032,JavaScript,JavaScript,JavaScript,Correct,Required,"You will use React, HTML, JavaScript and Git every day.",,Mapped
+JD032,React,React,React,Correct,Required,"You will use React, HTML, JavaScript and Git every day.",,Mapped
+JD032,CSS,,CSS,Missing,Preferred,Bonus if you have used CSS.,,Not predicted
+JD033,Git,Git,Git,Correct,Required,"Required: Python, Node.js, PostgreSQL and Git.",,Mapped
+JD033,Node.js,Node.js,Node.js,Correct,Required,"Required: Python, Node.js, PostgreSQL and Git.",,Mapped
+JD033,PostgreSQL,Postgres,PostgreSQL,Correct,Required,"Required: Python, Node.js, PostgreSQL and Git.",,Mapped
+JD033,Python,Python,Python,Correct,Required,"Required: Python, Node.js, PostgreSQL and Git.",,Mapped
+JD033,REST APIs,,REST APIs,Missing,Preferred,Nice to have: REST APIs.,,Not predicted
+JD034,Content Writing,Content Writing,Content Writing,Correct,Required,"You will use WordPress, Research and Content Writing every day.",,Mapped
+JD034,Research,Research,Research,Correct,Required,"You will use WordPress, Research and Content Writing every day.",,Mapped
+JD034,SEO,SEO,SEO,Correct,Preferred,Nice to have: SEO.,,Mapped
+JD034,WordPress,WordPress,WordPress,Correct,Required,"You will use WordPress, Research and Content Writing every day.",,Mapped
+JD035,Blockchain,Blockchain,Blockchain,Wrong,,,,Mapped
+JD035,Canva,Canva,Canva,Correct,Required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,Mapped
+JD035,Copywriting,Copywriting,Copywriting,Correct,Required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,Mapped
+JD035,Email Marketing,Email Marketing,Email Marketing,Correct,Required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,Mapped
+JD035,Google Analytics,Google Analytics,Google Analytics,Correct,Required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,Mapped
+JD035,Social Media Marketing,Social Media Marketing,Social Media Marketing,Correct,Preferred,Nice to have: Social Media Marketing.,,Mapped
+JD036,Figma,Figma,Figma,Correct,Required,"Required: User Research, Figma and Wireframing.",,Mapped
+JD036,User Research,User Research,User Research,Correct,Required,"Required: User Research, Figma and Wireframing.",,Mapped
+JD036,Wireframing,Wireframing,Wireframing,Correct,Required,"Required: User Research, Figma and Wireframing.",,Mapped
+JD036,Design Systems,,Design Systems,Missing,Preferred,"Design Systems is a plus, not a must.",,Not predicted
+JD037,Accounting,Accounting,Accounting,Correct,Required,"You will use Financial Modelling, Tally and Accounting every day.",,Mapped
+JD037,Financial Modelling,Financial Modelling,Financial Modelling,Correct,Required,"You will use Financial Modelling, Tally and Accounting every day.",,Mapped
+JD037,Tally,Tally,Tally,Correct,Required,"You will use Financial Modelling, Tally and Accounting every day.",,Mapped
+JD037,GST,,GST,Missing,Preferred,Bonus if you have used GST.,,Not predicted
+JD038,Machine Learning,Machine Learning,Machine Learning,Correct,Preferred,Bonus if you have used Machine Learning.,,Mapped
+JD038,Pandas,Pandas,Pandas,Correct,Required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,Mapped
+JD038,PyTorch,PyTorch,PyTorch,Correct,Required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,Mapped
+JD038,Python,Python,Python,Correct,Required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,Mapped
+JD038,SQL,SQL,SQL,Correct,Required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,Mapped
+JD038,Statistics,Statistics,Statistics,Correct,Required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,Mapped
+JD039,Customer Support,Customer Support,Customer Support,Correct,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Mapped
+JD039,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Mapped
+JD039,Written English,Written English,Written English,Correct,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Mapped
+JD039,Zendesk,Zendesk,Zendesk,Correct,Preferred,"Zendesk is a plus, not a must.",,Mapped
+JD039,Teamwork,Teamwork,,Wrong,,,,Unmapped
+JD040,HR Operations,HR Operations,HR Operations,Correct,Preferred,"HR Operations is a plus, not a must.",,Mapped
+JD040,Interviewing,Interviewing,Interviewing,Correct,Required,"Required: Recruiting, Interviewing and Microsoft Excel.",,Mapped
+JD040,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"Required: Recruiting, Interviewing and Microsoft Excel.",,Mapped
+JD040,Recruiting,Recruiting,Recruiting,Correct,Required,"Required: Recruiting, Interviewing and Microsoft Excel.",,Mapped
+JD040,SAP,SAP,SAP,Wrong,,,,Mapped
+JD040,Leadership,Leadership,,Wrong,,,,Unmapped
+JD041,Data Cleaning,Data Cleaning,Data Cleaning,Correct,Required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,Mapped
+JD041,Machine Learning,Machine Learning,Machine Learning,Wrong,,,,Mapped
+JD041,Microsoft Excel,Microsoft Excel,Microsoft Excel,Correct,Required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,Mapped
+JD041,Power BI,,Power BI,Missing,Required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,Not predicted
+JD041,SQL,,SQL,Missing,Preferred,Bonus if you have used SQL.,,Not predicted
+JD042,Git,Git,Git,Correct,Required,"We need someone who knows JavaScript, React and Git.",,Mapped
+JD042,JavaScript,JavaScript,JavaScript,Correct,Required,"We need someone who knows JavaScript, React and Git.",,Mapped
+JD042,React,React,React,Correct,Required,"We need someone who knows JavaScript, React and Git.",,Mapped
+JD042,CSS,,CSS,Missing,Preferred,"CSS is a plus, not a must.",,Not predicted
+JD043,Git,Git,Git,Correct,Preferred,Nice to have: Git.,,Mapped
+JD043,Node.js,Node,Node.js,Correct,Required,"Required: REST APIs, PostgreSQL and Node.js.",,Mapped
+JD043,PostgreSQL,,PostgreSQL,Missing,Required,"Required: REST APIs, PostgreSQL and Node.js.",,Not predicted
+JD043,REST APIs,,REST APIs,Missing,Required,"Required: REST APIs, PostgreSQL and Node.js.",,Not predicted
+JD044,Content Writing,Content Writing,Content Writing,Correct,Required,"Required: SEO, Content Writing and Copy Editing.",,Mapped
+JD044,Research,Research,Research,Correct,Preferred,Bonus if you have used Research.,,Mapped
+JD044,SAP,SAP,SAP,Wrong,,,,Mapped
+JD044,SEO,SEO,SEO,Correct,Required,"Required: SEO, Content Writing and Copy Editing.",,Mapped
+JD044,Copy Editing,,Copy Editing,Missing,Required,"Required: SEO, Content Writing and Copy Editing.",,Not predicted
+JD045,Email Marketing,Email Marketing,Email Marketing,Correct,Required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",,Mapped
+JD045,Social Media Marketing,Social Media,Social Media Marketing,Correct,Required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",,Mapped
+JD045,Canva,,Canva,Missing,Preferred,Nice to have: Canva.,,Not predicted
+JD045,Copywriting,,Copywriting,Missing,Required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",,Not predicted
+JD046,Prototyping,Prototyping,Prototyping,Correct,Required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,Mapped
+JD046,User Research,User Research,User Research,Correct,Required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,Mapped
+JD046,Wireframing,Wireframing,Wireframing,Correct,Preferred,Nice to have: Wireframing.,,Mapped
+JD046,Problem Solving,Problem Solving,,Wrong,,,,Unmapped
+JD046,Design Systems,,Design Systems,Missing,Required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,Not predicted
+JD046,Figma,,Figma,Missing,Required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,Not predicted
+JD047,Accounting,Accounting,Accounting,Correct,Preferred,Nice to have: Accounting.,,Mapped
+JD047,Financial Modelling,Financial Modeling,Financial Modelling,Correct,Required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,Mapped
+JD047,GST,GST,GST,Correct,Required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,Mapped
+JD047,Microsoft Excel,Excel,Microsoft Excel,Correct,Required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,Mapped
+JD047,SAP,SAP,SAP,Wrong,,,,Mapped
+JD047,Tally,Tally,Tally,Correct,Required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,Mapped
+JD048,Machine Learning,ML,Machine Learning,Correct,Required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,Mapped
+JD048,Pandas,Pandas,Pandas,Correct,Required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,Mapped
+JD048,PyTorch,PyTorch,PyTorch,Correct,Preferred,Bonus if you have used PyTorch.,,Mapped
+JD048,Python,Python,Python,Correct,Required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,Mapped
+JD048,SQL,SQL,SQL,Correct,Required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,Mapped
+JD048,Statistics,Statistics,Statistics,Correct,Required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,Mapped
+JD049,Written English,Written English,Written English,Correct,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Mapped
+JD049,Zendesk,Zendesk,Zendesk,Correct,Preferred,"Zendesk is a plus, not a must.",,Mapped
+JD049,Customer Support,,Customer Support,Missing,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Not predicted
+JD049,Microsoft Excel,,Microsoft Excel,Missing,Required,"You will use Microsoft Excel, Customer Support and Written English every day.",,Not predicted
+JD050,HR Operations,HR Operations,HR Operations,Correct,Required,"Required: HR Operations, Microsoft Excel and Recruiting.",,Mapped
+JD050,Interviewing,Interviewing,Interviewing,Correct,Required,Nice to have: Interviewing.,,Mapped
+JD050,Microsoft Excel,Excel,Microsoft Excel,Correct,Required,"Required: HR Operations, Microsoft Excel and Recruiting.",,Mapped
+JD050,Recruiting,Recruiting,Recruiting,Correct,Required,"Required: HR Operations, Microsoft Excel and Recruiting.",,Mapped
