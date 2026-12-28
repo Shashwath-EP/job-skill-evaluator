@@ -920,6 +920,2673 @@
           "complete": false
         }
       ]
+    },
+    "JD011": {
+      "rows": [
+        {
+          "jd_id": "JD011",
+          "skill": "Data Cleaning",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD011",
+          "skill": "SQL",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD011",
+          "skill": "Tableau",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD011",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD011",
+          "skill": "Power BI",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD011",
+          "skill": "Python",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Python.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-27T19:44:34.112552+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-27T19:44:39.093017+00:00",
+          "rows": [
+            {
+              "jd_id": "JD011",
+              "skill": "Data Cleaning",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD011",
+              "skill": "SQL",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD011",
+              "skill": "Tableau",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD011",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD011",
+              "skill": "Power BI",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD011",
+              "skill": "Python",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used Python.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD012": {
+      "rows": [
+        {
+          "jd_id": "JD012",
+          "skill": "CSS",
+          "requirement": "Required",
+          "evidence": "You will use CSS, TypeScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD012",
+          "skill": "Git",
+          "requirement": "Required",
+          "evidence": "You will use CSS, TypeScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD012",
+          "skill": "TypeScript",
+          "requirement": "Required",
+          "evidence": "You will use CSS, TypeScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD012",
+          "skill": "HTML",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used HTML.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:40:45.048257+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T02:40:46.996108+00:00",
+          "rows": [
+            {
+              "jd_id": "JD012",
+              "skill": "CSS",
+              "requirement": "Required",
+              "evidence": "You will use CSS, TypeScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD012",
+              "skill": "Git",
+              "requirement": "Required",
+              "evidence": "You will use CSS, TypeScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD012",
+              "skill": "TypeScript",
+              "requirement": "Required",
+              "evidence": "You will use CSS, TypeScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD012",
+              "skill": "HTML",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used HTML.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD013": {
+      "rows": [
+        {
+          "jd_id": "JD013",
+          "skill": "Node.js",
+          "requirement": "Required",
+          "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD013",
+          "skill": "PostgreSQL",
+          "requirement": "Required",
+          "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD013",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD013",
+          "skill": "REST APIs",
+          "requirement": "Required",
+          "evidence": "You will use Node.js, PostgreSQL and Python every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD013",
+          "skill": "Docker",
+          "requirement": "Required",
+          "evidence": "Nice to have: Docker.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:43:27.984168+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD014": {
+      "rows": [
+        {
+          "jd_id": "JD014",
+          "skill": "Content Writing",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Research, SEO and Content Writing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD014",
+          "skill": "Research",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Research, SEO and Content Writing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD014",
+          "skill": "SEO",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Research, SEO and Content Writing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD014",
+          "skill": "WordPress",
+          "requirement": "Preferred",
+          "evidence": "WordPress is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:45:09.970837+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD015": {
+      "rows": [
+        {
+          "jd_id": "JD015",
+          "skill": "Canva",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD015",
+          "skill": "Copywriting",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD015",
+          "skill": "Email Marketing",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD015",
+          "skill": "Google Analytics",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD015",
+          "skill": "Social Media Marketing",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Social Media Marketing.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:46:58.129999+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD016": {
+      "rows": [
+        {
+          "jd_id": "JD016",
+          "skill": "Design Systems",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Prototyping, Figma and Design Systems.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD016",
+          "skill": "Figma",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Prototyping, Figma and Design Systems.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD016",
+          "skill": "Prototyping",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Prototyping, Figma and Design Systems.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD016",
+          "skill": "Wireframing",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Wireframing.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:48:44.203341+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD017": {
+      "rows": [
+        {
+          "jd_id": "JD017",
+          "skill": "Tally",
+          "requirement": "Required",
+          "evidence": "Required: Tally, Accounting and Financial Modelling.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD017",
+          "skill": "Financial Modelling",
+          "requirement": "Required",
+          "evidence": "Required: Tally, Accounting and Financial Modelling.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD017",
+          "skill": "Accounting",
+          "requirement": "Required",
+          "evidence": "Required: Tally, Accounting and Financial Modelling.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD017",
+          "skill": "GST",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used GST.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:50:10.253606+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T02:50:11.918327+00:00",
+          "rows": [
+            {
+              "jd_id": "JD017",
+              "skill": "Tally",
+              "requirement": "Required",
+              "evidence": "Required: Tally, Accounting and Financial Modelling.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD017",
+              "skill": "Financial Modelling",
+              "requirement": "Required",
+              "evidence": "Required: Tally, Accounting and Financial Modelling.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD017",
+              "skill": "Accounting",
+              "requirement": "Required",
+              "evidence": "Required: Tally, Accounting and Financial Modelling.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD017",
+              "skill": "GST",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used GST.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD018": {
+      "rows": [
+        {
+          "jd_id": "JD018",
+          "skill": "Machine Learning",
+          "requirement": "Required",
+          "evidence": "Required: Machine Learning, Pandas, SQL and PyTorch.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD018",
+          "skill": "Pandas",
+          "requirement": "Required",
+          "evidence": "Required: Machine Learning, Pandas, SQL and PyTorch.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD018",
+          "skill": "PyTorch",
+          "requirement": "Required",
+          "evidence": "Required: Machine Learning, Pandas, SQL and PyTorch.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD018",
+          "skill": "SQL",
+          "requirement": "Required",
+          "evidence": "Required: Machine Learning, Pandas, SQL and PyTorch.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD018",
+          "skill": "Statistics",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Statistics.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T02:51:33.205337+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD019": {
+      "rows": [
+        {
+          "jd_id": "JD019",
+          "skill": "Customer Support",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Microsoft Excel, Customer Support and Written English.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD019",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Microsoft Excel, Customer Support and Written English.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD019",
+          "skill": "Written English",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Microsoft Excel, Customer Support and Written English.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD019",
+          "skill": "Zendesk",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Zendesk.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:03:50.656313+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD020": {
+      "rows": [
+        {
+          "jd_id": "JD020",
+          "skill": "Interviewing",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Recruiting, Microsoft Excel and Interviewing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD020",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Recruiting, Microsoft Excel and Interviewing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD020",
+          "skill": "Recruiting",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Recruiting, Microsoft Excel and Interviewing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD020",
+          "skill": "HR Operations",
+          "requirement": "Preferred",
+          "evidence": "HR Operations is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:05:22.342420+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD021": {
+      "rows": [
+        {
+          "jd_id": "JD021",
+          "skill": "Data Cleaning",
+          "requirement": "Required",
+          "evidence": "Required: SQL, Tableau, Data Cleaning and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD021",
+          "skill": "SQL",
+          "requirement": "Required",
+          "evidence": "Required: SQL, Tableau, Data Cleaning and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD021",
+          "skill": "Statistics",
+          "requirement": "Required",
+          "evidence": "Required: SQL, Tableau, Data Cleaning and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD021",
+          "skill": "Tableau",
+          "requirement": "Required",
+          "evidence": "Required: SQL, Tableau, Data Cleaning and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD021",
+          "skill": "Python",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Python.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:13:14.509059+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD022": {
+      "rows": [
+        {
+          "jd_id": "JD022",
+          "skill": "CSS",
+          "requirement": "Required",
+          "evidence": "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD022",
+          "skill": "HTML",
+          "requirement": "Required",
+          "evidence": "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD022",
+          "skill": "JavaScript",
+          "requirement": "Required",
+          "evidence": "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD022",
+          "skill": "React",
+          "requirement": "Required",
+          "evidence": "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD022",
+          "skill": "TypeScript",
+          "requirement": "Required",
+          "evidence": "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD022",
+          "skill": "Git",
+          "requirement": "Preferred",
+          "evidence": "Git is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:15:11.048564+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD023": {
+      "rows": [
+        {
+          "jd_id": "JD023",
+          "skill": "Docker",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Python, Docker, Node.js and REST APIs",
+          "note": ""
+        },
+        {
+          "jd_id": "JD023",
+          "skill": "Node.js",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Python, Docker, Node.js and REST APIs",
+          "note": ""
+        },
+        {
+          "jd_id": "JD023",
+          "skill": "REST APIs",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Python, Docker, Node.js and REST APIs",
+          "note": ""
+        },
+        {
+          "jd_id": "JD023",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Python, Docker, Node.js and REST APIs",
+          "note": ""
+        },
+        {
+          "jd_id": "JD023",
+          "skill": "PostgreSQL",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used PostgreSQL.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:16:50.149432+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD024": {
+      "rows": [
+        {
+          "jd_id": "JD024",
+          "skill": "Copy Editing",
+          "requirement": "Required",
+          "evidence": "We need someone who knows WordPress, Copy Editing and SEO.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD024",
+          "skill": "SEO",
+          "requirement": "Required",
+          "evidence": "We need someone who knows WordPress, Copy Editing and SEO.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD024",
+          "skill": "WordPress",
+          "requirement": "Required",
+          "evidence": "We need someone who knows WordPress, Copy Editing and SEO.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD024",
+          "skill": "Research",
+          "requirement": "Preferred",
+          "evidence": "Research is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:19:21.244137+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD025": {
+      "rows": [
+        {
+          "jd_id": "JD025",
+          "skill": "Canva",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Canva, Google Analytics and Email Marketing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD025",
+          "skill": "Email Marketing",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Canva, Google Analytics and Email Marketing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD025",
+          "skill": "Google Analytics",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Canva, Google Analytics and Email Marketing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD025",
+          "skill": "Social Media Marketing",
+          "requirement": "Preferred",
+          "evidence": "Social Media Marketing is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:21:08.979710+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD026": {
+      "rows": [
+        {
+          "jd_id": "JD026",
+          "skill": "Design Systems",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Wireframing, Design Systems and Figma.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD026",
+          "skill": "Figma",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Wireframing, Design Systems and Figma.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD026",
+          "skill": "Wireframing",
+          "requirement": "Required",
+          "evidence": "We need someone who knows Wireframing, Design Systems and Figma.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD026",
+          "skill": "Prototyping",
+          "requirement": "Preferred",
+          "evidence": "Prototyping is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:22:12.188677+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD027": {
+      "rows": [
+        {
+          "jd_id": "JD027",
+          "skill": "Accounting",
+          "requirement": "Required",
+          "evidence": "You will use GST, Accounting, Tally and Financial Modelling every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD027",
+          "skill": "Financial Modelling",
+          "requirement": "Required",
+          "evidence": "You will use GST, Accounting, Tally and Financial Modelling every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD027",
+          "skill": "GST",
+          "requirement": "Required",
+          "evidence": "You will use GST, Accounting, Tally and Financial Modelling every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD027",
+          "skill": "Tally",
+          "requirement": "Required",
+          "evidence": "You will use GST, Accounting, Tally and Financial Modelling every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD027",
+          "skill": "Microsoft Excel",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Microsoft Excel.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:23:21.956097+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD028": {
+      "rows": [
+        {
+          "jd_id": "JD028",
+          "skill": "Machine Learning",
+          "requirement": "Required",
+          "evidence": "You will use Machine Learning, Pandas and PyTorch every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD028",
+          "skill": "Pandas",
+          "requirement": "Required",
+          "evidence": "You will use Machine Learning, Pandas and PyTorch every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD028",
+          "skill": "PyTorch",
+          "requirement": "Required",
+          "evidence": "You will use Machine Learning, Pandas and PyTorch every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD028",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "Bonus if you have used Python.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:24:41.445399+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD029": {
+      "rows": [
+        {
+          "jd_id": "JD029",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Microsoft Excel, Written English and Zendesk.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD029",
+          "skill": "Written English",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Microsoft Excel, Written English and Zendesk.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD029",
+          "skill": "Zendesk",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Microsoft Excel, Written English and Zendesk.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD029",
+          "skill": "Customer Support",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Customer Support.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:26:19.445858+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD030": {
+      "rows": [
+        {
+          "jd_id": "JD030",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD030",
+          "skill": "HR Operations",
+          "requirement": "Required",
+          "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD030",
+          "skill": "Recruiting",
+          "requirement": "Required",
+          "evidence": "Required: Microsoft Excel, HR Operations and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD030",
+          "skill": "Interviewing",
+          "requirement": "Required",
+          "evidence": "Interviewing is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T03:27:15.518740+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD031": {
+      "rows": [
+        {
+          "jd_id": "JD031",
+          "skill": "Data Cleaning",
+          "requirement": "Required",
+          "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD031",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD031",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD031",
+          "skill": "Statistics",
+          "requirement": "Required",
+          "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD031",
+          "skill": "SQL",
+          "requirement": "Preferred",
+          "evidence": "SQL is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T12:51:41.479493+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T12:51:42.881072+00:00",
+          "rows": [
+            {
+              "jd_id": "JD031",
+              "skill": "Data Cleaning",
+              "requirement": "Required",
+              "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD031",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD031",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD031",
+              "skill": "Statistics",
+              "requirement": "Required",
+              "evidence": "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD031",
+              "skill": "SQL",
+              "requirement": "Preferred",
+              "evidence": "SQL is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD032": {
+      "rows": [
+        {
+          "jd_id": "JD032",
+          "skill": "Git",
+          "requirement": "Required",
+          "evidence": "You will use React, HTML, JavaScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD032",
+          "skill": "HTML",
+          "requirement": "Required",
+          "evidence": "You will use React, HTML, JavaScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD032",
+          "skill": "JavaScript",
+          "requirement": "Required",
+          "evidence": "You will use React, HTML, JavaScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD032",
+          "skill": "React",
+          "requirement": "Required",
+          "evidence": "You will use React, HTML, JavaScript and Git every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD032",
+          "skill": "CSS",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used CSS.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:00:14.557381+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:00:15.332110+00:00",
+          "rows": [
+            {
+              "jd_id": "JD032",
+              "skill": "Git",
+              "requirement": "Required",
+              "evidence": "You will use React, HTML, JavaScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD032",
+              "skill": "HTML",
+              "requirement": "Required",
+              "evidence": "You will use React, HTML, JavaScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD032",
+              "skill": "JavaScript",
+              "requirement": "Required",
+              "evidence": "You will use React, HTML, JavaScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD032",
+              "skill": "React",
+              "requirement": "Required",
+              "evidence": "You will use React, HTML, JavaScript and Git every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD032",
+              "skill": "CSS",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used CSS.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD033": {
+      "rows": [
+        {
+          "jd_id": "JD033",
+          "skill": "Git",
+          "requirement": "Required",
+          "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD033",
+          "skill": "Node.js",
+          "requirement": "Required",
+          "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD033",
+          "skill": "PostgreSQL",
+          "requirement": "Required",
+          "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD033",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD033",
+          "skill": "REST APIs",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: REST APIs.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:01:17.607276+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:01:18.982159+00:00",
+          "rows": [
+            {
+              "jd_id": "JD033",
+              "skill": "Git",
+              "requirement": "Required",
+              "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD033",
+              "skill": "Node.js",
+              "requirement": "Required",
+              "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD033",
+              "skill": "PostgreSQL",
+              "requirement": "Required",
+              "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD033",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "Required: Python, Node.js, PostgreSQL and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD033",
+              "skill": "REST APIs",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: REST APIs.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD034": {
+      "rows": [
+        {
+          "jd_id": "JD034",
+          "skill": "Content Writing",
+          "requirement": "Required",
+          "evidence": "You will use WordPress, Research and Content Writing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD034",
+          "skill": "Research",
+          "requirement": "Required",
+          "evidence": "You will use WordPress, Research and Content Writing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD034",
+          "skill": "WordPress",
+          "requirement": "Required",
+          "evidence": "You will use WordPress, Research and Content Writing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD034",
+          "skill": "SEO",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: SEO.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:02:23.932518+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD035": {
+      "rows": [
+        {
+          "jd_id": "JD035",
+          "skill": "Canva",
+          "requirement": "Required",
+          "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD035",
+          "skill": "Copywriting",
+          "requirement": "Required",
+          "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD035",
+          "skill": "Email Marketing",
+          "requirement": "Required",
+          "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD035",
+          "skill": "Google Analytics",
+          "requirement": "Required",
+          "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD035",
+          "skill": "Social Media Marketing",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Social Media Marketing.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:03:49.682935+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:03:52.163339+00:00",
+          "rows": [
+            {
+              "jd_id": "JD035",
+              "skill": "Canva",
+              "requirement": "Required",
+              "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD035",
+              "skill": "Copywriting",
+              "requirement": "Required",
+              "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD035",
+              "skill": "Email Marketing",
+              "requirement": "Required",
+              "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD035",
+              "skill": "Google Analytics",
+              "requirement": "Required",
+              "evidence": "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD035",
+              "skill": "Social Media Marketing",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: Social Media Marketing.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD036": {
+      "rows": [
+        {
+          "jd_id": "JD036",
+          "skill": "Figma",
+          "requirement": "Required",
+          "evidence": "Required: User Research, Figma and Wireframing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD036",
+          "skill": "User Research",
+          "requirement": "Required",
+          "evidence": "Required: User Research, Figma and Wireframing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD036",
+          "skill": "Wireframing",
+          "requirement": "Required",
+          "evidence": "Required: User Research, Figma and Wireframing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD036",
+          "skill": "Design Systems",
+          "requirement": "Preferred",
+          "evidence": "Design Systems is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:04:51.750802+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:04:52.647104+00:00",
+          "rows": [
+            {
+              "jd_id": "JD036",
+              "skill": "Figma",
+              "requirement": "Required",
+              "evidence": "Required: User Research, Figma and Wireframing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD036",
+              "skill": "User Research",
+              "requirement": "Required",
+              "evidence": "Required: User Research, Figma and Wireframing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD036",
+              "skill": "Wireframing",
+              "requirement": "Required",
+              "evidence": "Required: User Research, Figma and Wireframing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD036",
+              "skill": "Design Systems",
+              "requirement": "Preferred",
+              "evidence": "Design Systems is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD037": {
+      "rows": [
+        {
+          "jd_id": "JD037",
+          "skill": "Accounting",
+          "requirement": "Required",
+          "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD037",
+          "skill": "Financial Modelling",
+          "requirement": "Required",
+          "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD037",
+          "skill": "Tally",
+          "requirement": "Required",
+          "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD037",
+          "skill": "GST",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used GST.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:06:05.906972+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:06:06.507008+00:00",
+          "rows": [
+            {
+              "jd_id": "JD037",
+              "skill": "Accounting",
+              "requirement": "Required",
+              "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD037",
+              "skill": "Financial Modelling",
+              "requirement": "Required",
+              "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD037",
+              "skill": "Tally",
+              "requirement": "Required",
+              "evidence": "You will use Financial Modelling, Tally and Accounting every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD037",
+              "skill": "GST",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used GST.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD038": {
+      "rows": [
+        {
+          "jd_id": "JD038",
+          "skill": "Pandas",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD038",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD038",
+          "skill": "PyTorch",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD038",
+          "skill": "Statistics",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD038",
+          "skill": "Machine Learning",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Machine Learning.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD038",
+          "skill": "SQL",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:08:18.661005+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:08:19.659115+00:00",
+          "rows": [
+            {
+              "jd_id": "JD038",
+              "skill": "Pandas",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD038",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD038",
+              "skill": "PyTorch",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD038",
+              "skill": "Statistics",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD038",
+              "skill": "Machine Learning",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used Machine Learning.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD038",
+              "skill": "SQL",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD039": {
+      "rows": [
+        {
+          "jd_id": "JD039",
+          "skill": "Customer Support",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD039",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD039",
+          "skill": "Written English",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD039",
+          "skill": "Zendesk",
+          "requirement": "Preferred",
+          "evidence": "Zendesk is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:09:46.701046+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:09:47.717887+00:00",
+          "rows": [
+            {
+              "jd_id": "JD039",
+              "skill": "Customer Support",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD039",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD039",
+              "skill": "Written English",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD039",
+              "skill": "Zendesk",
+              "requirement": "Preferred",
+              "evidence": "Zendesk is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD040": {
+      "rows": [
+        {
+          "jd_id": "JD040",
+          "skill": "Recruiting",
+          "requirement": "Required",
+          "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD040",
+          "skill": "Interviewing",
+          "requirement": "Required",
+          "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD040",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD040",
+          "skill": "HR Operations",
+          "requirement": "Preferred",
+          "evidence": "HR Operations is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:11:05.745894+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:11:06.625418+00:00",
+          "rows": [
+            {
+              "jd_id": "JD040",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Interviewing",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "HR Operations",
+              "requirement": "Required",
+              "evidence": "HR Operations is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:26:34.020561+00:00",
+          "rows": [
+            {
+              "jd_id": "JD040",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Interviewing",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "HR Operations",
+              "requirement": "Required",
+              "evidence": "HR Operations is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        },
+        {
+          "timestamp": "2026-12-28T13:26:34.862735+00:00",
+          "rows": [
+            {
+              "jd_id": "JD040",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Interviewing",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: Recruiting, Interviewing and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD040",
+              "skill": "HR Operations",
+              "requirement": "Preferred",
+              "evidence": "HR Operations is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD041": {
+      "rows": [
+        {
+          "jd_id": "JD041",
+          "skill": "Data Cleaning",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD041",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD041",
+          "skill": "Power BI",
+          "requirement": "Required",
+          "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD041",
+          "skill": "SQL",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used SQL.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:17:23.387062+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:17:24.212640+00:00",
+          "rows": [
+            {
+              "jd_id": "JD041",
+              "skill": "Data Cleaning",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD041",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD041",
+              "skill": "Power BI",
+              "requirement": "Required",
+              "evidence": "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD041",
+              "skill": "SQL",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used SQL.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD042": {
+      "rows": [
+        {
+          "jd_id": "JD042",
+          "skill": "Git",
+          "requirement": "Required",
+          "evidence": "We need someone who knows JavaScript, React and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD042",
+          "skill": "JavaScript",
+          "requirement": "Required",
+          "evidence": "We need someone who knows JavaScript, React and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD042",
+          "skill": "React",
+          "requirement": "Required",
+          "evidence": "We need someone who knows JavaScript, React and Git.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD042",
+          "skill": "CSS",
+          "requirement": "Preferred",
+          "evidence": "CSS is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:22:28.375157+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:22:29.523305+00:00",
+          "rows": [
+            {
+              "jd_id": "JD042",
+              "skill": "Git",
+              "requirement": "Required",
+              "evidence": "We need someone who knows JavaScript, React and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD042",
+              "skill": "JavaScript",
+              "requirement": "Required",
+              "evidence": "We need someone who knows JavaScript, React and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD042",
+              "skill": "React",
+              "requirement": "Required",
+              "evidence": "We need someone who knows JavaScript, React and Git.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD042",
+              "skill": "CSS",
+              "requirement": "Preferred",
+              "evidence": "CSS is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD043": {
+      "rows": [
+        {
+          "jd_id": "JD043",
+          "skill": "Node.js",
+          "requirement": "Required",
+          "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD043",
+          "skill": "PostgreSQL",
+          "requirement": "Required",
+          "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD043",
+          "skill": "REST APIs",
+          "requirement": "Required",
+          "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD043",
+          "skill": "Git",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Git.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:23:25.860125+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:26:08.132781+00:00",
+          "rows": [
+            {
+              "jd_id": "JD043",
+              "skill": "Node.js",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "PostgreSQL",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "REST APIs",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "Git",
+              "requirement": "Required",
+              "evidence": "Nice to have: Git.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        },
+        {
+          "timestamp": "2026-12-28T13:26:09.178474+00:00",
+          "rows": [
+            {
+              "jd_id": "JD043",
+              "skill": "Node.js",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "PostgreSQL",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "REST APIs",
+              "requirement": "Required",
+              "evidence": "Required: REST APIs, PostgreSQL and Node.js.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD043",
+              "skill": "Git",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: Git.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD044": {
+      "rows": [
+        {
+          "jd_id": "JD044",
+          "skill": "Content Writing",
+          "requirement": "Required",
+          "evidence": "Required: SEO, Content Writing and Copy Editing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD044",
+          "skill": "Copy Editing",
+          "requirement": "Required",
+          "evidence": "Required: SEO, Content Writing and Copy Editing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD044",
+          "skill": "SEO",
+          "requirement": "Required",
+          "evidence": "Required: SEO, Content Writing and Copy Editing.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD044",
+          "skill": "Research",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used Research.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:24:23.072223+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:24:23.596211+00:00",
+          "rows": [
+            {
+              "jd_id": "JD044",
+              "skill": "Content Writing",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "Copy Editing",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "SEO",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "Research",
+              "requirement": "Required",
+              "evidence": "Bonus if you have used Research.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:25:40.194562+00:00",
+          "rows": [
+            {
+              "jd_id": "JD044",
+              "skill": "Content Writing",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "Copy Editing",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "SEO",
+              "requirement": "Required",
+              "evidence": "Required: SEO, Content Writing and Copy Editing.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD044",
+              "skill": "Research",
+              "requirement": "Required",
+              "evidence": "Bonus if you have used Research.",
+              "note": ""
+            }
+          ],
+          "complete": true
+        }
+      ]
+    },
+    "JD045": {
+      "rows": [
+        {
+          "jd_id": "JD045",
+          "skill": "Copywriting",
+          "requirement": "Required",
+          "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD045",
+          "skill": "Email Marketing",
+          "requirement": "Required",
+          "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD045",
+          "skill": "Social Media Marketing",
+          "requirement": "Required",
+          "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD045",
+          "skill": "Canva",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Canva.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:25:18.655835+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:25:19.340724+00:00",
+          "rows": [
+            {
+              "jd_id": "JD045",
+              "skill": "Copywriting",
+              "requirement": "Required",
+              "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD045",
+              "skill": "Email Marketing",
+              "requirement": "Required",
+              "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD045",
+              "skill": "Social Media Marketing",
+              "requirement": "Required",
+              "evidence": "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD045",
+              "skill": "Canva",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: Canva.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD046": {
+      "rows": [
+        {
+          "jd_id": "JD046",
+          "skill": "Figma",
+          "requirement": "Required",
+          "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD046",
+          "skill": "Design Systems",
+          "requirement": "Required",
+          "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD046",
+          "skill": "User Research",
+          "requirement": "Required",
+          "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD046",
+          "skill": "Prototyping",
+          "requirement": "Required",
+          "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD046",
+          "skill": "Wireframing",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Wireframing.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:28:43.942160+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:28:44.413854+00:00",
+          "rows": [
+            {
+              "jd_id": "JD046",
+              "skill": "Figma",
+              "requirement": "Required",
+              "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD046",
+              "skill": "Design Systems",
+              "requirement": "Required",
+              "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD046",
+              "skill": "User Research",
+              "requirement": "Required",
+              "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD046",
+              "skill": "Prototyping",
+              "requirement": "Required",
+              "evidence": "You will use User Research, Design Systems, Figma and Prototyping every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD046",
+              "skill": "Wireframing",
+              "requirement": "Preferred",
+              "evidence": "Nice to have: Wireframing.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD047": {
+      "rows": [
+        {
+          "jd_id": "JD047",
+          "skill": "Tally",
+          "requirement": "Required",
+          "evidence": "You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD047",
+          "skill": "Financial Modelling",
+          "requirement": "Required",
+          "evidence": "You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD047",
+          "skill": "GST",
+          "requirement": "Required",
+          "evidence": "You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD047",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD047",
+          "skill": "Accounting",
+          "requirement": "Preferred",
+          "evidence": "Nice to have: Accounting.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:30:50.826450+00:00",
+          "rows": [],
+          "complete": false
+        }
+      ]
+    },
+    "JD048": {
+      "rows": [
+        {
+          "jd_id": "JD048",
+          "skill": "Pandas",
+          "requirement": "Required",
+          "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD048",
+          "skill": "Machine Learning",
+          "requirement": "Required",
+          "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD048",
+          "skill": "Python",
+          "requirement": "Required",
+          "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD048",
+          "skill": "Statistics",
+          "requirement": "Required",
+          "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD048",
+          "skill": "SQL",
+          "requirement": "Required",
+          "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD048",
+          "skill": "PyTorch",
+          "requirement": "Preferred",
+          "evidence": "Bonus if you have used PyTorch.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:36:03.582961+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:36:04.369768+00:00",
+          "rows": [
+            {
+              "jd_id": "JD048",
+              "skill": "Pandas",
+              "requirement": "Required",
+              "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD048",
+              "skill": "Machine Learning",
+              "requirement": "Required",
+              "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD048",
+              "skill": "Python",
+              "requirement": "Required",
+              "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD048",
+              "skill": "Statistics",
+              "requirement": "Required",
+              "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD048",
+              "skill": "SQL",
+              "requirement": "Required",
+              "evidence": "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD048",
+              "skill": "PyTorch",
+              "requirement": "Preferred",
+              "evidence": "Bonus if you have used PyTorch.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD049": {
+      "rows": [
+        {
+          "jd_id": "JD049",
+          "skill": "Customer Support",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD049",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD049",
+          "skill": "Written English",
+          "requirement": "Required",
+          "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD049",
+          "skill": "Zendesk",
+          "requirement": "Preferred",
+          "evidence": "Zendesk is a plus, not a must.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:36:58.237103+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:36:58.814930+00:00",
+          "rows": [
+            {
+              "jd_id": "JD049",
+              "skill": "Customer Support",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD049",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD049",
+              "skill": "Written English",
+              "requirement": "Required",
+              "evidence": "You will use Microsoft Excel, Customer Support and Written English every day.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD049",
+              "skill": "Zendesk",
+              "requirement": "Preferred",
+              "evidence": "Zendesk is a plus, not a must.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
+    },
+    "JD050": {
+      "rows": [
+        {
+          "jd_id": "JD050",
+          "skill": "HR Operations",
+          "requirement": "Required",
+          "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD050",
+          "skill": "Microsoft Excel",
+          "requirement": "Required",
+          "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD050",
+          "skill": "Recruiting",
+          "requirement": "Required",
+          "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+          "note": ""
+        },
+        {
+          "jd_id": "JD050",
+          "skill": "Interviewing",
+          "requirement": "Required",
+          "evidence": "Nice to have: Interviewing.",
+          "note": ""
+        }
+      ],
+      "complete": true,
+      "history": [
+        {
+          "timestamp": "2026-12-28T13:38:00.840983+00:00",
+          "rows": [],
+          "complete": false
+        },
+        {
+          "timestamp": "2026-12-28T13:38:01.402019+00:00",
+          "rows": [
+            {
+              "jd_id": "JD050",
+              "skill": "HR Operations",
+              "requirement": "Required",
+              "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD050",
+              "skill": "Microsoft Excel",
+              "requirement": "Required",
+              "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD050",
+              "skill": "Recruiting",
+              "requirement": "Required",
+              "evidence": "Required: HR Operations, Microsoft Excel and Recruiting.",
+              "note": ""
+            },
+            {
+              "jd_id": "JD050",
+              "skill": "Interviewing",
+              "requirement": "Required",
+              "evidence": "Nice to have: Interviewing.",
+              "note": ""
+            }
+          ],
+          "complete": false
+        }
+      ]
     }
   },
   "aliases": [
